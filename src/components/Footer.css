@@ -1,0 +1,24 @@
+.footer{
+  margin-top:50px;
+  padding:30px;
+  text-align:center;
+
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(15px);
+  border-radius:20px;
+}
+
+.footer-box h3{
+  font-size:1.5rem;
+  font-weight:700;
+}
+
+.footer-box p{
+  opacity:0.8;
+}
+
+.footer-bottom{
+  margin-top:15px;
+  font-size:0.8rem;
+  opacity:0.7;
+}

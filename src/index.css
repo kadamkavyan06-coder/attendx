@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  transition:0.3s;
+}
+
+/* Light Mode */
+body.light{
+  background: linear-gradient(135deg,#74ebd5,#ACB6E5);
+  color:#111;
+}
+
+/* Dark Mode */
+body.dark{
+  background: #0f172a;
+  color:white;
+}
+
+button{
+  cursor:pointer;
+}
